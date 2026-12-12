@@ -1,0 +1,488 @@
+{
+  "AI Engineer": {
+    "core": [
+      "Python",
+      "Machine Learning",
+      "Deep Learning",
+      "LLMs",
+      "NLP",
+      "PyTorch"
+    ],
+    "secondary": [
+      "TensorFlow",
+      "LangChain",
+      "AWS",
+      "Docker",
+      "Git",
+      "Azure"
+    ]
+  },
+  "Machine Learning Engineer": {
+    "core": [
+      "Python",
+      "Machine Learning",
+      "TensorFlow",
+      "PyTorch",
+      "SQL",
+      "Statistics"
+    ],
+    "secondary": [
+      "AWS",
+      "Docker",
+      "Kubernetes",
+      "Git",
+      "Linux",
+      "Spark"
+    ]
+  },
+  "Cybersecurity Engineer": {
+    "core": [
+      "Networking",
+      "Linux",
+      "Python",
+      "AWS",
+      "Azure",
+      "Git"
+    ],
+    "secondary": [
+      "Docker",
+      "Kubernetes",
+      "Terraform",
+      "SQL",
+      "JavaScript",
+      "Java"
+    ]
+  },
+  "Data Scientist": {
+    "core": [
+      "Python",
+      "SQL",
+      "Machine Learning",
+      "Statistics",
+      "Data Modeling",
+      "Deep Learning"
+    ],
+    "secondary": [
+      "TensorFlow",
+      "AWS",
+      "Tableau",
+      "NLP",
+      "Spark",
+      "Excel"
+    ]
+  },
+  "MLOps Engineer": {
+    "core": [
+      "Python",
+      "Docker",
+      "Kubernetes",
+      "AWS",
+      "Linux",
+      "Git"
+    ],
+    "secondary": [
+      "Terraform",
+      "Airflow",
+      "Machine Learning",
+      "Azure",
+      "TensorFlow",
+      "PyTorch"
+    ]
+  },
+  "Data Engineer": {
+    "core": [
+      "Python",
+      "SQL",
+      "Spark",
+      "Airflow",
+      "Snowflake",
+      "AWS"
+    ],
+    "secondary": [
+      "Kafka",
+      "dbt",
+      "Docker",
+      "Linux",
+      "Data Modeling",
+      "Azure"
+    ]
+  },
+  "Data Analyst": {
+    "core": [
+      "SQL",
+      "Python",
+      "Excel",
+      "Power BI",
+      "Statistics",
+      "Tableau"
+    ],
+    "secondary": [
+      "AWS",
+      "Google Cloud",
+      "Data Modeling",
+      "Snowflake",
+      "Git",
+      "Agile"
+    ]
+  },
+  "Cloud Engineer": {
+    "core": [
+      "AWS",
+      "Azure",
+      "Google Cloud",
+      "Docker",
+      "Kubernetes",
+      "Terraform"
+    ],
+    "secondary": [
+      "Linux",
+      "Python",
+      "Networking",
+      "Git",
+      "SQL",
+      "Java"
+    ]
+  },
+  "NLP Engineer": {
+    "core": [
+      "Python",
+      "NLP",
+      "LLMs",
+      "PyTorch",
+      "Deep Learning",
+      "Machine Learning"
+    ],
+    "secondary": [
+      "TensorFlow",
+      "LangChain",
+      "AWS",
+      "Docker",
+      "Git",
+      "SQL"
+    ]
+  },
+  "DevOps Engineer": {
+    "core": [
+      "Docker",
+      "Kubernetes",
+      "Linux",
+      "AWS",
+      "Terraform",
+      "Git"
+    ],
+    "secondary": [
+      "Python",
+      "Azure",
+      "Google Cloud",
+      "Networking",
+      "SQL",
+      "Agile"
+    ]
+  },
+  "Computer Vision Engineer": {
+    "core": [
+      "Python",
+      "Deep Learning",
+      "PyTorch",
+      "TensorFlow",
+      "Machine Learning",
+      "Linux"
+    ],
+    "secondary": [
+      "Docker",
+      "AWS",
+      "Git",
+      "Statistics",
+      "SQL",
+      "Java"
+    ]
+  },
+  "Prompt Engineer": {
+    "core": [
+      "LLMs",
+      "Python",
+      "LangChain",
+      "NLP",
+      "Machine Learning",
+      "Git"
+    ],
+    "secondary": [
+      "JavaScript",
+      "React",
+      "AWS",
+      "SQL",
+      "Agile",
+      "Figma"
+    ]
+  },
+  "Data Architect": {
+    "core": [
+      "SQL",
+      "Data Modeling",
+      "Snowflake",
+      "AWS",
+      "Spark",
+      "Python"
+    ],
+    "secondary": [
+      "Azure",
+      "Kafka",
+      "Airflow",
+      "dbt",
+      "Google Cloud",
+      "Linux"
+    ]
+  },
+  "Full Stack Developer": {
+    "core": [
+      "JavaScript",
+      "TypeScript",
+      "React",
+      "Python",
+      "SQL",
+      "Git"
+    ],
+    "secondary": [
+      "Docker",
+      "AWS",
+      "Linux",
+      "Figma",
+      "Agile",
+      "Java"
+    ]
+  },
+  "Backend Developer": {
+    "core": [
+      "Python",
+      "Java",
+      "SQL",
+      "Git",
+      "Docker",
+      "Linux"
+    ],
+    "secondary": [
+      "AWS",
+      "Kafka",
+      "TypeScript",
+      "Kubernetes",
+      "Networking",
+      "Agile"
+    ]
+  },
+  "Cloud Security Architect": {
+    "core": [
+      "AWS",
+      "Azure",
+      "Networking",
+      "Linux",
+      "Terraform",
+      "Kubernetes"
+    ],
+    "secondary": [
+      "Python",
+      "Docker",
+      "Google Cloud",
+      "Git",
+      "SQL",
+      "Agile"
+    ]
+  },
+  "Frontend Developer": {
+    "core": [
+      "React",
+      "JavaScript",
+      "TypeScript",
+      "Figma",
+      "Git",
+      "Agile"
+    ],
+    "secondary": [
+      "Python",
+      "AWS",
+      "Docker",
+      "SQL",
+      "Linux",
+      "Java"
+    ]
+  },
+  "Business Analyst": {
+    "core": [
+      "SQL",
+      "Excel",
+      "Power BI",
+      "Tableau",
+      "Agile",
+      "Data Modeling"
+    ],
+    "secondary": [
+      "Python",
+      "Statistics",
+      "Snowflake",
+      "Figma",
+      "Git",
+      "AWS"
+    ]
+  },
+  "Product Manager": {
+    "core": [
+      "Agile",
+      "Excel",
+      "SQL",
+      "Figma",
+      "Data Modeling",
+      "Power BI"
+    ],
+    "secondary": [
+      "Python",
+      "Tableau",
+      "Statistics",
+      "LLMs",
+      "Git",
+      "AWS"
+    ]
+  },
+  "Site Reliability Engineer": {
+    "core": [
+      "Linux",
+      "Kubernetes",
+      "Docker",
+      "AWS",
+      "Python",
+      "Terraform"
+    ],
+    "secondary": [
+      "Networking",
+      "Git",
+      "Google Cloud",
+      "Azure",
+      "SQL",
+      "Java"
+    ]
+  },
+  "BI Developer": {
+    "core": [
+      "SQL",
+      "Power BI",
+      "Tableau",
+      "Excel",
+      "Data Modeling",
+      "Snowflake"
+    ],
+    "secondary": [
+      "Python",
+      "dbt",
+      "AWS",
+      "Statistics",
+      "Azure",
+      "Agile"
+    ]
+  },
+  "Analytics Engineer": {
+    "core": [
+      "SQL",
+      "dbt",
+      "Snowflake",
+      "Python",
+      "Data Modeling",
+      "Git"
+    ],
+    "secondary": [
+      "Airflow",
+      "AWS",
+      "Tableau",
+      "Power BI",
+      "Spark",
+      "Agile"
+    ]
+  },
+  "Blockchain Developer": {
+    "core": [
+      "JavaScript",
+      "TypeScript",
+      "Python",
+      "Git",
+      "Linux",
+      "Networking"
+    ],
+    "secondary": [
+      "React",
+      "Docker",
+      "AWS",
+      "Java",
+      "SQL",
+      "Agile"
+    ]
+  },
+  "UI/UX Designer": {
+    "core": [
+      "Figma",
+      "Agile",
+      "React",
+      "JavaScript",
+      "Excel",
+      "Data Modeling"
+    ],
+    "secondary": [
+      "TypeScript",
+      "Git",
+      "Python",
+      "SQL",
+      "Tableau",
+      "Power BI"
+    ]
+  },
+  "Database Administrator": {
+    "core": [
+      "SQL",
+      "Linux",
+      "Data Modeling",
+      "AWS",
+      "Snowflake",
+      "Python"
+    ],
+    "secondary": [
+      "Azure",
+      "Google Cloud",
+      "Networking",
+      "Docker",
+      "Git",
+      "Excel"
+    ]
+  },
+  "QA Automation Engineer": {
+    "core": [
+      "Python",
+      "Java",
+      "JavaScript",
+      "Git",
+      "SQL",
+      "Linux"
+    ],
+    "secondary": [
+      "Docker",
+      "Agile",
+      "TypeScript",
+      "AWS",
+      "React",
+      "Networking"
+    ]
+  },
+  "Technical Support Specialist": {
+    "core": [
+      "Linux",
+      "Networking",
+      "Excel",
+      "SQL",
+      "Git",
+      "Agile"
+    ],
+    "secondary": [
+      "Python",
+      "AWS",
+      "Azure",
+      "JavaScript",
+      "Docker",
+      "Power BI"
+    ]
+  }
+}

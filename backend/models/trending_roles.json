@@ -1,0 +1,50 @@
+[
+  {
+    "role": "AI Engineer",
+    "domain": "AI & ML",
+    "demand_score": 99,
+    "growth_pct": 163
+  },
+  {
+    "role": "Machine Learning Engineer",
+    "domain": "AI & ML",
+    "demand_score": 97,
+    "growth_pct": 40
+  },
+  {
+    "role": "Cybersecurity Engineer",
+    "domain": "Cybersecurity",
+    "demand_score": 96,
+    "growth_pct": 124
+  },
+  {
+    "role": "Data Scientist",
+    "domain": "Data & Analytics",
+    "demand_score": 95,
+    "growth_pct": 36
+  },
+  {
+    "role": "MLOps Engineer",
+    "domain": "AI & ML",
+    "demand_score": 94,
+    "growth_pct": 85
+  },
+  {
+    "role": "Data Engineer",
+    "domain": "Data & Analytics",
+    "demand_score": 93,
+    "growth_pct": 28
+  },
+  {
+    "role": "Data Analyst",
+    "domain": "Data & Analytics",
+    "demand_score": 92,
+    "growth_pct": 23
+  },
+  {
+    "role": "Cloud Engineer",
+    "domain": "Infrastructure & Cloud",
+    "demand_score": 91,
+    "growth_pct": 25
+  }
+]

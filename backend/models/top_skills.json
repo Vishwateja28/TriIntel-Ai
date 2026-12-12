@@ -1,0 +1,138 @@
+[
+  {
+    "skill": "Python",
+    "count": 23562
+  },
+  {
+    "skill": "AWS",
+    "count": 21964
+  },
+  {
+    "skill": "SQL",
+    "count": 16107
+  },
+  {
+    "skill": "Docker",
+    "count": 11499
+  },
+  {
+    "skill": "Azure",
+    "count": 11453
+  },
+  {
+    "skill": "Kubernetes",
+    "count": 7665
+  },
+  {
+    "skill": "TensorFlow",
+    "count": 7513
+  },
+  {
+    "skill": "Linux",
+    "count": 7436
+  },
+  {
+    "skill": "Git",
+    "count": 7318
+  },
+  {
+    "skill": "NLP",
+    "count": 7222
+  },
+  {
+    "skill": "Machine Learning",
+    "count": 6396
+  },
+  {
+    "skill": "Data Modeling",
+    "count": 5941
+  },
+  {
+    "skill": "Snowflake",
+    "count": 5918
+  },
+  {
+    "skill": "Tableau",
+    "count": 5876
+  },
+  {
+    "skill": "Statistics",
+    "count": 5857
+  },
+  {
+    "skill": "React",
+    "count": 5806
+  },
+  {
+    "skill": "PyTorch",
+    "count": 5790
+  },
+  {
+    "skill": "Java",
+    "count": 5768
+  },
+  {
+    "skill": "Google Cloud",
+    "count": 5550
+  },
+  {
+    "skill": "dbt",
+    "count": 5325
+  },
+  {
+    "skill": "Power BI",
+    "count": 4956
+  },
+  {
+    "skill": "LLMs",
+    "count": 4833
+  },
+  {
+    "skill": "LangChain",
+    "count": 4823
+  },
+  {
+    "skill": "JavaScript",
+    "count": 4601
+  },
+  {
+    "skill": "Figma",
+    "count": 4287
+  },
+  {
+    "skill": "Terraform",
+    "count": 3925
+  },
+  {
+    "skill": "Excel",
+    "count": 3706
+  },
+  {
+    "skill": "TypeScript",
+    "count": 3680
+  },
+  {
+    "skill": "Networking",
+    "count": 3619
+  },
+  {
+    "skill": "Deep Learning",
+    "count": 3613
+  },
+  {
+    "skill": "Agile",
+    "count": 3450
+  },
+  {
+    "skill": "Airflow",
+    "count": 3345
+  },
+  {
+    "skill": "Spark",
+    "count": 2813
+  },
+  {
+    "skill": "Kafka",
+    "count": 2686
+  }
+]
